@@ -45,7 +45,7 @@
 <script setup lang="ts">
 import { ref, watch, nextTick } from 'vue';
 import { customers } from '@/data';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import DxButton from 'devextreme-vue/button';
 import DxDataGrid, {
   DxColumn,
