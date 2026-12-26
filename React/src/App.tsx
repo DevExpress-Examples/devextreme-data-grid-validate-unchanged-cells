@@ -3,7 +3,7 @@ import {
 } from 'react';
 import Button from 'devextreme-react/button';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import DataGrid, {
   type DataGridTypes, Column, Editing, type DataGridRef, PatternRule, RequiredRule, StringLengthRule, Toolbar, Item,
 } from 'devextreme-react/data-grid';
